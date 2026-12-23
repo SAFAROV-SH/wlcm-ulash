@@ -1,0 +1,10 @@
+{
+  "name": "wlcm-ulash",
+  "version": "1.0.0",
+  "description": "WLCM (Click, Payme, Uzum, Paylov, Alif, karta) onlayn to'lovini API orqali ulash: Node.js moduli, buyruqlar va qo'llanma",
+  "type": "module",
+  "main": "wlcm.js",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test test/*.test.js", "start": "node example/server.js" }
+}

@@ -1,0 +1,6 @@
+node_modules/
+.env
+wlcm-keys*.json
+*.probe
+data/
+*.log
